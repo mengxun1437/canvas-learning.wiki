@@ -8,5 +8,5 @@
 
 
 
-你可以通过我的[个人博客](mengxun1437.github.io)或者此项目的[Wiki文档](https://github.com/mengxun1437/canvas-learning/wiki)进行查看
+你可以通过我的[个人博客](https://mengxun1437.github.io)或者此项目的[Wiki文档](https://github.com/mengxun1437/canvas-learning/wiki)进行查看
 
